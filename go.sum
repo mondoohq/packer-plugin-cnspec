@@ -103,6 +103,8 @@ github.com/DATA-DOG/go-sqlmock v1.5.2/go.mod h1:88MAG/4G7SMwSE3CeA0ZKzrT5CiOU3OJ
 github.com/DataDog/datadog-go v3.2.0+incompatible/go.mod h1:LButxg5PwREeZtORoXG3tL4fMGNddJ+vMq1mwgfaqoQ=
 github.com/Masterminds/goutils v1.1.1 h1:5nUrii3FMTL5diU80unEVvNevw1nH4+ZV4DSLVJLSYI=
 github.com/Masterminds/goutils v1.1.1/go.mod h1:8cTjp+g8YejhMuvIA5y2vz3BpJxksy863GQaJW2MFNU=
+github.com/Masterminds/semver v1.5.0 h1:H65muMkzWKEuNDnfl9d70GUjFniHKHRbFPGBuZ3QEww=
+github.com/Masterminds/semver v1.5.0/go.mod h1:MB6lktGJrhw8PrUyiEoblNEGEQ+RzHPF078ddwwvV3Y=
 github.com/Masterminds/semver/v3 v3.1.1/go.mod h1:VPu/7SZ7ePZ3QOrcuXROw5FAcLl4a0cBrbBpGY/8hQs=
 github.com/Masterminds/semver/v3 v3.4.0 h1:Zog+i5UMtVoCU8oKka5P7i9q9HgrJeGzI9SA1Xbatp0=
 github.com/Masterminds/semver/v3 v3.4.0/go.mod h1:4V+yj/TJE1HU9XfppCwVMZq3I84lprf4nC11bSS5beM=
@@ -997,12 +999,12 @@ github.com/zclconf/go-cty-debug v0.0.0-20240509010212-0d6042c53940/go.mod h1:CmB
 go.etcd.io/etcd/api/v3 v3.5.1/go.mod h1:cbVKeC6lCfl7j/8jBhAK6aIYO9XOjdptoxU/nLQcPvs=
 go.etcd.io/etcd/client/pkg/v3 v3.5.1/go.mod h1:IJHfcCEKxYu1Os13ZdwCwIUTUVGYTSAM3YSwc9/Ac1g=
 go.etcd.io/etcd/client/v2 v2.305.1/go.mod h1:pMEacxZW7o8pg4CrFE7pquyCJJzZvkvdD2RibOCCCGs=
-go.mondoo.com/cnspec v0.0.0-20261214142422-b3b2feb5d86b h1:UTzw+bvKgiE9+hPkgy+TX6gxmkq06zQRIiErrH9To0M=
-go.mondoo.com/cnspec v0.0.0-20261214142422-b3b2feb5d86b/go.mod h1:WqsLdgA1e+NblydgGwSKolnMv33JOKEytUDA7FhgBAM=
+go.mondoo.com/cnspec v0.0.0-20261215082654-546f56255dbd h1:fRx+kLQZaOCHsG5Haz5yiKR1A0xKdz7BQdILVqT+YtA=
+go.mondoo.com/cnspec v0.0.0-20261215082654-546f56255dbd/go.mod h1:1AS7AgndgLmoom1n9LYW0BBdME7rTqKOJMcZUDiVZzM=
 go.mondoo.com/mondoo-go v0.0.0-20261112084338-6bd209e2cc03 h1:TllPnLHIcLXwhkTCab4SoSKwvlcEiXoDRpkqii+aRt0=
 go.mondoo.com/mondoo-go v0.0.0-20261112084338-6bd209e2cc03/go.mod h1:3B3UE1ZIb67vyYTbK/ALwRvUfms++3cYPlYkZLW7QKM=
-go.mondoo.com/mql v0.0.0-20261214102403-c795e52ad18d h1:86Rj8cCI8cmb9Es362ZK8A1UXqgoe/R8+oFJiHnA6VQ=
-go.mondoo.com/mql v0.0.0-20261214102403-c795e52ad18d/go.mod h1:VxS2xSj9JJ9HzyRVbd77lkZPwqnnkb6iLxxHZuj6nL0=
+go.mondoo.com/mql v0.0.0-20261215072422-56c3eab4a15e h1:vj4N+0Ahnw1VkADPI0T2xwvVpf1244EoepYI9JkkGks=
+go.mondoo.com/mql v0.0.0-20261215072422-56c3eab4a15e/go.mod h1:VxS2xSj9JJ9HzyRVbd77lkZPwqnnkb6iLxxHZuj6nL0=
 go.mondoo.com/ranger-rpc v0.8.3 h1:l8hVJlx/y/Yf4s7ou6hG/hMWCofC7wpmOpIxWyQUtEg=
 go.mondoo.com/ranger-rpc v0.8.3/go.mod h1:g+7tUWYyWzS7uFkU8CnGg36t2kdiZ0XVbMhIc4MZS4o=
 go.opencensus.io v0.21.0/go.mod h1:mSImk1erAIZhrmZN+AvHh14ztQfjbGwt4TtuofqLduU=
