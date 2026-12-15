@@ -13,8 +13,8 @@ require (
 	github.com/spf13/viper v1.21.0
 	github.com/stretchr/testify v1.12.1
 	github.com/zclconf/go-cty v1.20.0
-	go.mondoo.com/cnspec v0.0.0-20261214142422-b3b2feb5d86b
-	go.mondoo.com/mql v0.0.0-20261214102403-c795e52ad18d
+	go.mondoo.com/cnspec v0.0.0-20261215082654-546f56255dbd
+	go.mondoo.com/mql v0.0.0-20261215072422-56c3eab4a15e
 	golang.org/x/crypto v0.58.0
 )
 
