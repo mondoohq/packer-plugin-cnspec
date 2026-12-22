@@ -13,8 +13,8 @@ require (
 	github.com/spf13/viper v1.21.0
 	github.com/stretchr/testify v1.12.1
 	github.com/zclconf/go-cty v1.20.1
-	go.mondoo.com/cnspec v0.0.0-20261221102359-64ba70a1ee3e
-	go.mondoo.com/mql v0.0.0-20261221065723-e23b97b9f5cf
+	go.mondoo.com/cnspec v0.0.0-20261222082506-9fe17d34aff9
+	go.mondoo.com/mql v0.0.0-20261222070050-24abc1490a6a
 	golang.org/x/crypto v0.62.0
 )
 
@@ -198,7 +198,7 @@ require (
 	github.com/skeema/knownhosts v1.3.3 // indirect
 	github.com/spdx/tools-golang v0.5.7 // indirect
 	github.com/spf13/afero v1.16.1 // indirect
-	github.com/spf13/cast v1.10.0 // indirect
+	github.com/spf13/cast v1.11.0 // indirect
 	github.com/spf13/cobra v1.10.2 // indirect
 	github.com/spf13/pflag v1.1.0 // indirect
 	github.com/subosito/gotenv v1.6.0 // indirect
