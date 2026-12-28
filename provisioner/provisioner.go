@@ -714,6 +714,7 @@ func (p *Provisioner) executeCnspec(ui packer.Ui, comm packer.Communicator) erro
 	for _, msg := range report.Errors {
 		if policy.IsNotApplicableMessage(msg) {
 			ui.Say("WARNING: no policy applies to this asset, so no checks were evaluated")
+			break
 		}
 	}
 
