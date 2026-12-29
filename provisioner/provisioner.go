@@ -165,6 +165,23 @@ func scorePassesThreshold(score uint32, threshold int) bool {
 	return score >= uint32(threshold)
 }
 
+// checkScanReport decides whether a finished scan fails the build. An asset
+// that no policy applies to was not evaluated, but nothing went wrong with it,
+// so it does not fail the build. Every other asset error does.
+func checkScanReport(report *policy.ReportCollection, threshold int) error {
+	if !scorePassesThreshold(report.GetWorstScore(), threshold) {
+		return fmt.Errorf("scan has completed with %d score, does not pass score threshold %d", report.GetWorstScore(), threshold)
+	}
+
+	for _, msg := range report.Errors {
+		if !policy.IsNotApplicableMessage(msg) {
+			return errors.New("scan failed with errors, use `debug: true` logging for more details")
+		}
+	}
+
+	return nil
+}
+
 func validateFileConfig(name string, config string, req bool) error {
 	if req {
 		if name == "" {
@@ -694,12 +711,15 @@ func (p *Provisioner) executeCnspec(ui packer.Ui, comm packer.Communicator) erro
 	// default is to pass all controls
 	scoreThreshold := determineScoreThreshold(p.config.OnFailure, p.config.RiskThreshold)
 
-	if !scorePassesThreshold(report.GetWorstScore(), scoreThreshold) {
-		return fmt.Errorf("scan has completed with %d score, does not pass score threshold %d", report.GetWorstScore(), scoreThreshold)
+	for _, msg := range report.Errors {
+		if policy.IsNotApplicableMessage(msg) {
+			ui.Say("WARNING: no policy applies to this asset, so no checks were evaluated")
+			break
+		}
 	}
 
-	if len(report.Errors) > 0 {
-		return errors.New("scan failed with errors, use `debug: true` logging for more details")
+	if err := checkScanReport(report, scoreThreshold); err != nil {
+		return err
 	}
 
 	ui.Say("scan completed successfully")
